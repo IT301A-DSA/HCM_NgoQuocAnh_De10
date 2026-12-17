@@ -1,42 +1,42 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 10
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:** Ngô Quốc Anh
+- **Lớp:** CNTT5
 - **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Phiên bản Python (gõ `python --version`):**
+- **Hệ điều hành (Windows/macOS):** Windows
+- **Phiên bản Python (gõ `python --version`):** Python 3.14.5
 
 ## 4.1. Phân tích độ phức tạp
 
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
 |---|---|---|
-| tim_may | | |
-| loc_trung | | |
-| goi_het | | |
+| tim_may | O(n^2) | duyệt danh sách và tìm kiếm phần tử |
+| loc_trung | O(n^2) | duyệt danh sách và trả về phần tử thỏa điều kiện |
+| goi_het | O(1) | lấy từng phần tử |
 
 ## 4.2. Hàng máy chờ kiểm tra
 
 > Chấm trực tiếp trên file phonedoc/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
-- [ ] enqueue
-- [ ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
-- [ ] size
+- [ac] enqueue
+- [ac] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
+- [ac] size
 
 ## 4.3. Lịch bảo hành có nút Hoàn tác
 
 > Chấm trực tiếp trên file phonedoc/lich_bao_hanh.py.
 
-- [ ] huy_bao_hanh
-- [ ] hoan_tac
+- [ac] huy_bao_hanh
+- [ac] hoan_tac
 
 ## 4.4. Nút Làm lại
 
 > Chấm trực tiếp trên file phonedoc/lich_bao_hanh.py.
 
-- [ ] hoan_tac đẩy thao tác vào _lam_lai
-- [ ] lam_lai
-- [ ] dat_bao_hanh, huy_bao_hanh xoá hết các thao tác chờ làm lại
+- [ac] hoan_tac đẩy thao tác vào _lam_lai
+- [ac] lam_lai
+- [] dat_bao_hanh, huy_bao_hanh xoá hết các thao tác chờ làm lại
 
 ## 4.5. Đệ quy
 
